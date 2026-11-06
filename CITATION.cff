@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Measurement audits of LLM safety evaluation: recomputable data for three manuscript drafts"
+abstract: "Stored data and a standard-library script behind three manuscript drafts auditing response parsing, LLM-judge and rule-classifier validity, and a floor effect in ablation-based attribution. No paper here is peer-reviewed; all quoted figures are recomputed from the committed data."
+authors:
+  - family-names: Zhang
+    given-names: Yangyi
+    affiliation: Georgetown University
+repository-code: "https://github.com/ZhangYangyi03/llm-safety-eval-audits"
+license: CC-BY-4.0
+type: dataset
+keywords: [measurement validity, LLM safety evaluation, reproducibility, negative controls]

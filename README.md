@@ -1,8 +1,10 @@
 # Measurement audits of LLM safety evaluation
 
-Three manuscripts and the raw data behind every number in them. Each is currently
-under technical check at the journal named below. No paper here has been through
-peer review; none is a published result.
+Three manuscript drafts and the raw data behind every number in them. Each was
+submitted to the journal named below according to the author's records; this
+repository contains no editorial correspondence, so submission and review
+status cannot be verified from here. No paper here has been through peer review,
+none has been accepted, and none is a published result.
 
 The common subject is measurement validity: in each case an evaluation instrument
 was taken on faith, and re-deriving its numbers from the stored evidence did not
