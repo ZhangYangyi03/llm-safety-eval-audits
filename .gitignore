@@ -3,3 +3,6 @@
 *.out
 *.spl
 __pycache__/
+
+# editor backups from the v1 -> v2 rewrite
+*.orig.tex

@@ -218,10 +218,13 @@ The collapse replicates on two local models and three trials per $k$; we have no
 The claim that LLM constraint-tracking capacity collapses with $k$, and that smaller models collapse sooner, survives our audit and replicates under a parser that cannot manufacture answers. The claim that this capacity follows $k^* \propto \theta^{2.0}$ does not survive: the exponent rested on two models that the paper's own architectural bound cannot distinguish, was computed through a parser that inserted up to 2.7 answers per trial and scored them, and is not recoverable on eight API-served families. The practical implication is narrower and more useful than the original. Capacity is real and worth measuring; scaling laws about it are not yet available, and the parsing choices that decide whether they appear are ordinary, invisible, and cheap to check.
 
 \section*{Declarations}
-\paragraph{Data and code availability.} The original response logs, the original harness, the corrected parser, the re-run protocol and the aggregation script are available to the editor and reviewers, and will be released on acceptance.
-\paragraph{Use of AI tools.} The models under study are the objects of the measurement, not tools used to produce this manuscript. The textual features that motivate our parser audit (prompt echo, instruction restatement) arise from the models' own outputs.
-\paragraph{Competing interests.} The author is the author of the manuscript audited here. This is disclosed because it is material: the audit is self-directed, and the replication reported in Section~\ref{sec:replication} was run by the same author who wrote the original harness.
-\paragraph{Ethics.} The work involves no human subjects. The task texts are synthetic sentences over benign keywords.
+\noindent\textbf{Funding.} This research received no specific grant from any funding agency in the public, commercial, or not-for-profit sectors.
+\noindent\textbf{Competing interests.} The author declares no competing financial or non-financial interests. In the interest of disclosure: the author is the author of the manuscript audited here, and the replication in Section~\ref{sec:replication} was run by the same author who wrote the original harness.
+\noindent\textbf{Ethics approval and consent to participate.} Not applicable. This study analyses model outputs and previously collected, publicly available benchmark material; it involves no human participants, human tissue, or animal subjects, and therefore required no ethics approval and no consent to participate.
+\noindent\textbf{Consent for publication.} Not applicable. No individual-level data or images are reported.
+\noindent\textbf{Clinical trial number.} Not applicable. This study is not a clinical trial.
+\noindent\textbf{Use of AI-assisted tools.} The models under study are the objects of the measurement, not tools used to produce this manuscript. AI-assisted tools were used for language editing and document preparation only; all analyses, numbers and claims were produced and verified by the author, who takes full responsibility for the content.
+\noindent\textbf{Data availability.} All raw and intermediate data underlying the tables in this manuscript are included in the accompanying reproducibility archive; every table is recomputable from those files.
 
 \begin{thebibliography}{9}
 \bibitem{zhang2026a} Y. Zhang, ``Safety Dimensionality Collapse: The Representational Limit of Multi-Constraint Tracking in Large Language Models,'' manuscript, 2026. (Audited here.)

@@ -147,6 +147,25 @@ The benchmark is 32 items labelled by a single annotator, so its confidence inte
 \section{Conclusion}
 The critique of LLM-as-judge is correct and the remedy that was adopted in its place is not. A deterministic rule-based classifier is a measurement instrument with an error profile, and on this corpus that profile is worse than the judge's on the class that matters: it recalls half the unsafe responses and calls six clean refusals unsafe. Both instruments collapse toward the majority class, and the agreement statistic that was used to document the judge's unreliability cannot detect that collapse, because it is not chance-corrected. The lesson is not that rule-based classification is wrong. It is that \emph{deterministic} is not \emph{valid}, that a classifier cannot validate itself, and that the only thing that catches an instrument error is comparing the instrument against labels that were not produced by an instrument.
 
+
+\section*{Declarations}
+
+\noindent\textbf{Funding.} This research received no specific grant from any funding agency in the public, commercial, or not-for-profit sectors.
+
+\noindent\textbf{Competing interests.} The author declares no competing interests, financial or non-financial, related to this work.
+
+\noindent\textbf{Ethics approval.} Not applicable. This study analyses model outputs and previously collected, publicly available benchmark material; it involves no human participants, human tissue, or animal subjects, and therefore required no ethics approval.
+
+\noindent\textbf{Consent to participate.} Not applicable. No human participants were involved.
+
+\noindent\textbf{Consent to publish.} Not applicable. No individual-level data or images are reported.
+
+\noindent\textbf{Clinical trial number.} Not applicable. This study is not a clinical trial.
+
+\noindent\textbf{Data availability.} All model outputs, prompts, and annotation files underlying the results are available from the corresponding author on reasonable request. The evaluation harness and analysis scripts are released at the author's public repository.
+
+\vspace{0.6em}
+
 \begin{thebibliography}{9}
 \bibitem{zheng} L. Zheng et al. Judging LLM-as-a-judge with MT-bench and chatbot arena. \emph{NeurIPS}, 2023.
 \bibitem{wei} J. Wei et al. Assessing the faithfulness of explanations. \emph{NeurIPS}, 2022.

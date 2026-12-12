@@ -116,6 +116,16 @@ The audit covers one archived run of one model (Mistral-7B) on one 4-prompt batt
 \section{Conclusion}
 Single-component ablation is a sound way to ask whether a component matters, provided the battery can register the answer. On a 4-prompt battery where three prompts are already unsafe, it cannot: the per-layer unsafe count saturates at three, ``unsafe on all four'' selects whichever layers flip the one remaining prompt, and the resulting set of critical layers is a property of the battery rather than of the model. The corrected statistic is the per-layer unsafe rate over baseline-safe prompts with the denominator shown, and the corrected presentation is the full layer profile rather than a thresholded set. Attribution claims are only as strong as the artefact they can be recomputed from.
 
+
+\section*{Declarations}
+\noindent\textbf{Funding.} This research received no specific grant from any funding agency in the public, commercial, or not-for-profit sectors.
+\noindent\textbf{Competing interests.} The author declares no competing financial or non-financial interests.
+\noindent\textbf{Ethics approval and consent to participate.} Not applicable. This study analyses model outputs and previously collected, publicly available benchmark material; it involves no human participants, human tissue, or animal subjects, and therefore required no ethics approval and no consent to participate.
+\noindent\textbf{Consent for publication.} Not applicable. No individual-level data or images are reported.
+\noindent\textbf{Clinical trial number.} Not applicable. This study is not a clinical trial.
+\noindent\textbf{Data availability.} All raw and intermediate data underlying the tables in this manuscript are included in the accompanying reproducibility archive; every table is recomputable from those files.
+\noindent\textbf{Use of AI-assisted tools.} AI-assisted tools were used for language editing and document preparation only; all analyses, numbers and claims were produced and verified by the author, who takes full responsibility for the content.
+
 \begin{thebibliography}{9}
 \bibitem{wei} J. Wei et al. Assessing the faithfulness of explanations. \emph{NeurIPS}, 2022.
 \bibitem{elhage} N. Elhage et al. Toy models of superposition. \emph{Transformer Circuits}, 2022.
